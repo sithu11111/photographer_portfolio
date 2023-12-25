@@ -7,10 +7,10 @@ const Projects = () => {
         Projects
       </p>
       <div className="flex flex-wrap gap-5 justify-around mb-20 mx-10">
-        <div className="max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
+        <div className="max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 overflow-hidden">
           <a href="#">
             <img
-              className="rounded-t-lg"
+              className="rounded-t-lg hover:scale-110 duration-300"
               src="./src/img/pocket.png"
               alt
             />
@@ -48,10 +48,10 @@ const Projects = () => {
           </div>
           
         </div>
-        <div className="max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
+        <div className="max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 overflow-hidden">
           <a href="#">
             <img
-              className="rounded-t-lg"
+              className="rounded-t-lg hover:scale-110 duration-300 "
               src="./src/img/makaan.png"
               alt
             />
