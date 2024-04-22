@@ -2,17 +2,17 @@ import React from "react";
 
 const Projects = () => {
   return (
-    <div>
-      <p className=" font-heading text-3xl text-center font-bold mt-20 mb-20">
+    <div id="projects" data-aos="fade-down"
+    >
+      <p className="target:mt-20 font-heading text-3xl text-center font-bold mt-20 mb-20">
         Projects
       </p>
       <div className="flex flex-wrap gap-5 justify-around mb-20 mx-10">
         <div className="max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 overflow-hidden">
           <a href="#">
             <img
-              className="rounded-t-lg hover:scale-110 duration-300"
-              src="./src/img/pocket.png"
-              alt
+              className=" rounded-t-lg hover:scale-110 duration-300"
+              src="../img/pocket.png"
             />
           </a>
           <div className="p-5">
@@ -51,22 +51,21 @@ const Projects = () => {
         <div className="max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 overflow-hidden">
           <a href="#">
             <img
-              className="rounded-t-lg hover:scale-110 duration-300 "
-              src="./src/img/makaan.png"
-              alt
+              className=" rounded-t-lg hover:scale-110 duration-300 "
+              src="../img/lucille.png"
             />
           </a>
           <div className="p-5">
             <a href="#">
               <h5 className="mb-2 text-2xl font-heading font-bold tracking-tight text-gray-900 dark:text-white">
-              Agency Website
+              Lucille Music
               </h5>
             </a>
             <p className="mb-3 font-body text-gray-700 dark:text-gray-400">
               This project builts with Tailwind, flowbite and React.js .
             </p>
             <a
-              href="https://timely-yeot-20f848.netlify.app/"
+              href="https://lucille-music-gallery.netlify.app/"
               className="inline-flex items-center px-3 py-2 text-sm font-medium text-center text-white group rounded-lg bg-gradient-to-br from-cyan-500 to-blue-500 group-hover:from-cyan-500 group-hover:to-blue-500 hover:text-white dark:text-white focus:ring-4 focus:outline-none focus:ring-cyan-200"
             >
               Click to see demo
@@ -90,6 +89,8 @@ const Projects = () => {
           
         </div>
       </div>
+      <hr id="contact" className="mt-0"/>
+
     </div>
   );
 };

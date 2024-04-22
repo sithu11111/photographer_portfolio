@@ -1,16 +1,18 @@
-import React from 'react'
-import Nav from './components/Nav';
-import HeroSection from './components/HeroSection';
-import About from './components/About';
-import Skills from './components/Skills';
-import Services from './components/Services';
-import Projects from './components/Projects';
-import Contact from './components/Contact';
-import Footer from './components/Footer';
+import React from "react";
+import Nav from "./components/Nav";
+import HeroSection from "./components/HeroSection";
+import About from "./components/About";
+import Skills from "./components/Skills";
+import Services from "./components/Services";
+import Projects from "./components/Projects";
+import Contact from "./components/Contact";
+import Footer from "./components/Footer";
+import { HashLink as link } from "react-router-hash-link";
 
 const App = () => {
   return (
-      <div className=' h-[2000px]'>
+    // <browserRouter>
+      <div>
         <Nav />
         <HeroSection />
         <About />
@@ -20,7 +22,8 @@ const App = () => {
         <Contact />
         <Footer />
       </div>
+    // </browserRouter>
   );
-}
+};
 
-export default App
+export default App;

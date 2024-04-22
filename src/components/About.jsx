@@ -2,14 +2,15 @@ import React from "react";
 
 const About = () => {
   return (
-    <div>
-      <p className=" font-heading text-3xl text-center font-bold mb-20">
+    <div data-aos="fade-down" 
+    >
+      <p className=" target:mt-20 font-heading text-3xl text-center font-bold mb-20">
         About Me
       </p>
       <div className="block md:flex mb-20 ">
         <div className=" mx-7 md:mx-20 ">
           <img
-            src="./src/img/mypic2.jpeg"
+            src="../img/mypic2.jpeg"
             alt="mypic2"
             className=" max-h-[500px] rounded-2xl"
           />
@@ -33,6 +34,8 @@ const About = () => {
           </button>
         </div>
       </div>
+      <hr id="skills" className="mt-5 mb-20"/>
+
     </div>
   );
 };

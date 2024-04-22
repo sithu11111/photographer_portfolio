@@ -2,7 +2,7 @@ import React from "react";
 
 const HeroSection = () => {
   return (
-    <div className=" mx-7 md:mx-20 mt-20 mb-20">
+    <div className=" mx-7 md:mx-20 mt-20 mb-20 ">
       <div className=" flex justify-between items-center gap-5">
         <div className="flex flex-col ">
           <a href="#">
@@ -38,7 +38,7 @@ const HeroSection = () => {
         </div>
         <div>
           <img
-            src="../src/img/mypic1.jpeg"
+            src="../img/mypic1.jpeg"
             alt="mypic1"
             className=" max-h-[500px] rounded-3xl shadow-lg shadow-cyan-500/50"
           />
@@ -62,6 +62,7 @@ const HeroSection = () => {
           </span>
         </button>
       </div>
+      <hr id="about" className="mt-10"/>
     </div>
   );
 };

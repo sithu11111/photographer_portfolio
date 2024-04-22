@@ -2,9 +2,10 @@ import React from "react";
 
 const Contact = () => {
   return (
-    <div className="mb-20" id="#contact">
-      <p className=" font-heading text-3xl text-center font-bold mt-20 mb-20">
-        Projects
+    <div className="mb-20" id="contact" data-aos="fade-down"
+    >
+      <p className="target:mt-20 font-heading text-3xl text-center font-bold mt-20 mb-20">
+        Contact
       </p>
       <div className=" max-w-[500px] mx-7 md:mx-auto mb-10 items-center block">
         <div>

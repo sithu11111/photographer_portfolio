@@ -2,8 +2,9 @@ import React from "react";
 
 const Skills = () => {
   return (
-    <div>
-      <p className=" font-heading text-3xl text-center font-bold mb-20">
+    <div 
+    >
+      <p className="target:mt-20 font-heading text-3xl text-center font-bold mb-20">
         Skills
       </p>
       <div className="block md:flex justify-between mx-7">
@@ -177,6 +178,8 @@ const Skills = () => {
           />
         </div>
       </div>
+      <hr id="services" className="mt-10"/>
+
     </div>
   );
 };

@@ -2,12 +2,13 @@ import React from "react";
 
 const Services = () => {
   return (
-    <div className="mb-20">
-      <p className=" font-heading text-3xl text-center font-bold mt-20 mb-20">
+    <div className="mb-20" data-aos="fade-down"
+    >
+      <p className="target:mt-20 font-heading text-3xl text-center font-bold mt-20 mb-20">
         Services
       </p>
       <div className=" block  md:flex mb-20 mx-10 gap-3 items-center justify-around">
-        <div className="mb-5 border-2 border-natural-600 p-5 rounded-2xl  mx-auto max-w-[400px] item-center">
+        <div className="mb-5 border-2 border-natural-600 p-5 rounded-2xl  mx-auto max-w-[400px] item-center group ">
           <svg
             className=" mx-auto w-16 border-4 border-neutral-800 rounded-full p-2 mb-5"
             focusable="false"
@@ -55,6 +56,8 @@ const Services = () => {
           </p>
         </div>
       </div>
+      <hr id="projects" className="mt-5 "/>
+
     </div>
   );
 };
